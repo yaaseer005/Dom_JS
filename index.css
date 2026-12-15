@@ -1,0 +1,9 @@
+.destacada {
+  background: #fff4b8;
+  border: 2px solid #795b00;
+}
+
+button { cursor: pointer; }
+button:focus-visible {
+  outline: 3px solid #1b6d57;
+}
