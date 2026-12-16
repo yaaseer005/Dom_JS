@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+body.oscuro {
+  background-color: #172554;
+  color: #f8fafc;
+}
+#zona {
+  max-width: 640px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+img { display: block; width: 100%; height: auto; }
+button { padding: 10px 16px; margin: 8px 8px 0 0; }
+button:focus-visible { outline: 3px solid #2563eb; }

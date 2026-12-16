@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Visor de ambientes</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Visor de ambientes</h1>
+  <section id="zona">
+    <img id="imagen" src="imagenes/bosque.svg"
+      alt="Ilustración de un bosque" width="640" height="360">
+    <p id="nombre"></p>
+    <button id="cambiar" type="button">Cambiar imagen</button>
+    <button id="tema" type="button" aria-pressed="false">
+      Activar fondo oscuro
+    </button>
+  </section>
+  <p id="mensaje" role="status">Escape recupera el estado inicial.</p>
+</body>
+</html>

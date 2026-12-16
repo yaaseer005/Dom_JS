@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Ilustración del mar">
+<rect width="640" height="360" fill="#d8eefb"/><circle cx="520" cy="70" r="37" fill="#ffd76b"/>
+<rect y="170" width="640" height="190" fill="#348bb5"/><path d="M0 222 Q80 192 160 222 T320 222 T480 222 T640 222 V360 H0Z" fill="#1f6c94"/>
+<path d="M0 285 Q90 250 190 285 T390 285 T640 285 V360 H0Z" fill="#74cbd4"/>
+<path d="M0 328 Q160 290 310 328 T640 325 V360 H0Z" fill="#f2d89e"/>
+</svg>
